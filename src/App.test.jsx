@@ -38,6 +38,6 @@ describe("Little Lemon booking form", () => {
     await user.click(screen.getByRole("button", { name: /reserve a table/i }));
 
     expect(screen.getByRole("heading", { name: /your table request is ready/i })).toBeInTheDocument();
-    expect(screen.getByText("Sam Taylor")).toBeInTheDocument();
+    expect(screen.getByText(/thank you, sam taylor/i)).toBeInTheDocument();
   });
 });
