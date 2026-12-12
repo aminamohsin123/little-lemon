@@ -59,21 +59,6 @@ npm run build
 
 The production-ready files are generated in the `dist` folder.
 
-## Push the project to GitHub
-
-Create an empty repository on GitHub. Then run these commands from this project folder:
-
-```bash
-git init
-git add .
-git commit -m "Build Little Lemon table booking app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Replace the example GitHub URL with your own repository URL.
-
 ## Project structure
 
 ```text
