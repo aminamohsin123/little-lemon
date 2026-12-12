@@ -64,14 +64,20 @@ The production-ready files are generated in the `dist` folder.
 ```text
 little-lemon-booking/
 ├── index.html
+├── public/
+│   └── og-image.png
 ├── package.json
 ├── vite.config.js
 ├── README.md
 └── src/
     ├── App.jsx
+    ├── BookingForm.jsx
+    ├── BookingForm.test.jsx
     ├── App.test.jsx
     ├── main.jsx
     ├── styles.css
+    ├── times.js
+    ├── utils.js
     └── test/
         └── setup.js
 ```
